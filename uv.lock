@@ -2,9 +2,9 @@ version = 1
 revision = 5
 requires-python = ">=3.12, <3.15"
 resolution-markers = [
-    "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version >= '3.13' and sys_platform != 'darwin')",
+    "python_full_version >= '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
     "python_full_version >= '3.13' and platform_machine == 'x86_64' and sys_platform == 'darwin'",
-    "(python_full_version < '3.13' and platform_machine != 'x86_64') or (python_full_version < '3.13' and sys_platform != 'darwin')",
+    "python_full_version < '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
     "python_full_version < '3.13' and platform_machine == 'x86_64' and sys_platform == 'darwin'",
 ]
 
@@ -322,8 +322,8 @@ name = "cbor2"
 version = "6.1.5"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version >= '3.13' and sys_platform != 'darwin')",
-    "(python_full_version < '3.13' and platform_machine != 'x86_64') or (python_full_version < '3.13' and sys_platform != 'darwin')",
+    "python_full_version >= '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
+    "python_full_version < '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/39/34/d443914ea562a985ccb357682e17b7190d5d58eff797c741379be47a8f31/cbor2-6.1.5.tar.gz", hash = "sha256:6eb06160c42315ac0c4ded461c7d84d92fa18c69d13d17fc1dfc1fae96580c95", size = 94232, upload-time = "2026-10-01T18:09:33.621Z" }
 wheels = [
@@ -570,21 +570,21 @@ wheels = [
 
 [[package]]
 name = "clang-tidy"
-version = "23.1.3"
+version = "23.1.7"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/35/c9484d1e2ba9282e16219de2b03be9ec0e3d68490d9bf8a6f8a7693c359b/clang_tidy-23.1.3.tar.gz", hash = "sha256:28e59581a477e9d5603bed03b27e16d3061386ff7a91e98910b52cdcb8142866", size = 11742, upload-time = "2026-10-18T13:31:37.889Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/68/8c/a7c898907c40d314c7a4935c1d7fa759fa66e7da87cc3db546229f300933/clang_tidy-23.1.7.tar.gz", hash = "sha256:9ca6cec29c794174b9c3ac805edd83f15fd570564c4c76fd57baf1001df80045", size = 12478, upload-time = "2026-12-14T08:38:37.454Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f0/a6/b5b34b1770cc50aa216d33a45456c1a69375dee40a0abad91ef2656d570c/clang_tidy-23.1.3-py2.py3-none-macosx_10_9_x86_64.whl", hash = "sha256:6d745b16e375bfc2219bca5f6697dc17348313f6b1fc58f8fa7321172a59ecdf", size = 33090252, upload-time = "2026-10-18T13:31:05.484Z" },
-    { url = "https://files.pythonhosted.org/packages/26/42/65a2c5ee9be88b81d3890df15fd1af7f5bbab72a16ccf4d302454385e067/clang_tidy-23.1.3-py2.py3-none-macosx_11_0_arm64.whl", hash = "sha256:cbd31dea271cee7ed5b5048847e73b8208c8dde90e321e09c20d9146011f8ff2", size = 32337292, upload-time = "2026-10-18T13:31:08.528Z" },
-    { url = "https://files.pythonhosted.org/packages/3d/6f/1c50dacbc9ae537e0e40be27fa7b0a56e60dcc0a1fffd0d9b280b1ed6749/clang_tidy-23.1.3-py2.py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5639a8e65df6701ac144ee6b9e73aef4bdd3706cdc5849de1a5147c5aeaddf24", size = 43724222, upload-time = "2026-10-18T13:31:11.257Z" },
-    { url = "https://files.pythonhosted.org/packages/7a/f0/5d684465b0727e3d5364de38cead2775f73ff35f63694176a0694c2ab943/clang_tidy-23.1.3-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:6b2558bc396a6e792190700134609e041f657d7f8d15385e8b0aa66f5ffe21b5", size = 45607825, upload-time = "2026-10-18T13:31:14.181Z" },
-    { url = "https://files.pythonhosted.org/packages/21/58/07d920a86dbd88f034a6914adc61a3558ef40e8be00ff9f7a8b2635407f6/clang_tidy-23.1.3-py2.py3-none-manylinux_2_28_i686.whl", hash = "sha256:04583ea7f637efeef7f73d2e23ff1648b290aa18c431b89a5460538b0bea130d", size = 51180435, upload-time = "2026-10-18T13:31:17.202Z" },
-    { url = "https://files.pythonhosted.org/packages/2a/f0/34f4a9830dd63005d80534eed5ee8b47675c018c1651ad468c1ede89eade/clang_tidy-23.1.3-py2.py3-none-manylinux_2_31_armv7l.whl", hash = "sha256:050ac21eda71704c1e77735e9648a11377de9fb4956ef20002994099045fc6ab", size = 41812533, upload-time = "2026-10-18T13:31:20.121Z" },
-    { url = "https://files.pythonhosted.org/packages/b1/6e/0c9f9358c7866d1f1bdb99afaa8c6b7ab6f2d23a8ce9c5eba8042c9b5507/clang_tidy-23.1.3-py2.py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:4a82ed56af8cbc22f95b620aff579a20de117a207bab0b28a9a34b070aed3c03", size = 42756928, upload-time = "2026-10-18T13:31:23.181Z" },
-    { url = "https://files.pythonhosted.org/packages/eb/f4/fc9adcd218d968aa9f2071cab3ba69806ae2b2ab972549da4f38762c661b/clang_tidy-23.1.3-py2.py3-none-musllinux_1_2_i686.whl", hash = "sha256:fdd49aed207392cbf86adc369a0ef8c3cb4b984475ad24a010e3340c0d3d6e32", size = 53434012, upload-time = "2026-10-18T13:31:26.206Z" },
-    { url = "https://files.pythonhosted.org/packages/50/e2/2de366a8ed70452d3e0c69d496c993bc0d9bc8d8a8eb9e41418a0a44c130/clang_tidy-23.1.3-py2.py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:af33afba33bd6a4fa60b98ccd54f0a6873ba255d2fd7d5bd18ecc70fcb5746ba", size = 48306604, upload-time = "2026-10-18T13:31:29.489Z" },
-    { url = "https://files.pythonhosted.org/packages/bb/bc/5d4becfce7a6470905048df6b81af7b9de64f9a49e8044ef072d6b6dfbc6/clang_tidy-23.1.3-py2.py3-none-win32.whl", hash = "sha256:f102ad272836e0ab9bfdf6fb0b2b85ea10e227d32d5f6cb9116bc9d8cca9c320", size = 25091453, upload-time = "2026-10-18T13:31:32.619Z" },
-    { url = "https://files.pythonhosted.org/packages/ac/f0/cd5021e635cebaf42c696c46ecc583d77b4e3a396a1a58cdadb8b99c4ef2/clang_tidy-23.1.3-py2.py3-none-win_amd64.whl", hash = "sha256:cf0d0e671f707b5a668c035382b964056067076445e87b736b19ff482229010a", size = 28543370, upload-time = "2026-10-18T13:31:35.58Z" },
+    { url = "https://files.pythonhosted.org/packages/57/09/a176ea1c10d65c3999467ad7aa7fa990795ca8a4c933d5a34a772e1e4fa3/clang_tidy-23.1.7-py2.py3-none-macosx_10_9_x86_64.whl", hash = "sha256:f9d8200f7eff62b9f66aea9efbb6641ae96d54a55ba1f2a3aee0f21113d3db88", size = 33090995, upload-time = "2026-12-14T08:38:03.362Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/f6/73a789740819623e0915265652b89104c6ef85162da043f9a2f17c33c547/clang_tidy-23.1.7-py2.py3-none-macosx_11_0_arm64.whl", hash = "sha256:86314492bb85505022c0ce734b19cfb1e85e0c3337974a93e8d6eed7200cf36d", size = 32338803, upload-time = "2026-12-14T08:38:06.286Z" },
+    { url = "https://files.pythonhosted.org/packages/65/92/16d78c4be8cb8ae0c4a36df1cfc12cee2adaa2edb2da3613a5a4fff48f7a/clang_tidy-23.1.7-py2.py3-none-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:70648c5a8a452bceb6f063d8a5f14bff2dd03ab79b13bbb331909ece9044ec3c", size = 43726043, upload-time = "2026-12-14T08:38:08.981Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/16/8a93d3254168e76815c67fa55a8ac5d6273ed679a47a2d9405d915bb06af/clang_tidy-23.1.7-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:214aa1dc4a7ddb08b526b12019dea94735b1ed965663b05919f2ad73da1a67ed", size = 45607553, upload-time = "2026-12-14T08:38:11.803Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/cc/e14b9eb794352e0507bf7e366cd771d8bfac73dc6e46a65f58b5f3efd871/clang_tidy-23.1.7-py2.py3-none-manylinux_2_28_i686.whl", hash = "sha256:f6ad739b85557f3e0c29de2248ebcc952f5bdd37683d0ac73ee8c57fc6506db1", size = 51171758, upload-time = "2026-12-14T08:38:15.805Z" },
+    { url = "https://files.pythonhosted.org/packages/38/d5/acd5455c6531991fac22f5fcfb29147646db18b5aed6c050a7e4f39998e4/clang_tidy-23.1.7-py2.py3-none-manylinux_2_31_armv7l.whl", hash = "sha256:cd9a68bfb9ca2cd829edb6ee683a7e03949671dc4c9495eafd3c278fb9d9e638", size = 41813306, upload-time = "2026-12-14T08:38:18.716Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/58/c264c1bdfc797a0aa319496da065df2358ecf2ff7759a60f98db7d376bc1/clang_tidy-23.1.7-py2.py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:405421964d77dd1070e6078c686f1a16e0bf2d6567aba076e6ef695df6c9a7fb", size = 42756850, upload-time = "2026-12-14T08:38:21.936Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/e6/9212a5438f676c62163234e054e338c7940166bc377f1deb71c38b8484dc/clang_tidy-23.1.7-py2.py3-none-musllinux_1_2_i686.whl", hash = "sha256:04ce31e945ae76aff482c3344c2496a217bd9ac4245bec35a90aa4f45234a651", size = 53419033, upload-time = "2026-12-14T08:38:25.277Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/65/d9e4c0ca4ea4930a84e6bc7e6188550a817de721ad302871f8d3b74f3b49/clang_tidy-23.1.7-py2.py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:c51d5edae9c4656e0620846f019f927fbc83fce8bafb4d25a1b6dee4609e553c", size = 48310161, upload-time = "2026-12-14T08:38:29.488Z" },
+    { url = "https://files.pythonhosted.org/packages/14/85/38bcbccadad2eb1b63ad52c0d72c2e1cad53c5178386683bc10eafd25aeb/clang_tidy-23.1.7-py2.py3-none-win32.whl", hash = "sha256:8451f76fbda8efe0623b90615ba45f88e8676c109169e6b7bd3569f6d615eca0", size = 25221836, upload-time = "2026-12-14T08:38:32.364Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/3f/b137a40cfd586f3565fdd3ef9bef8276596b98306bf7f1c4fec3ccea85b1/clang_tidy-23.1.7-py2.py3-none-win_amd64.whl", hash = "sha256:c74bcd3cc490c777dce5ea3176907f19a5ff7b0fb106c5bdfbb45a2d2bb7fbe1", size = 28576514, upload-time = "2026-12-14T08:38:34.935Z" },
 ]
 
 [[package]]
@@ -634,8 +634,8 @@ name = "cryptography"
 version = "50.0.2"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version >= '3.13' and sys_platform != 'darwin')",
-    "(python_full_version < '3.13' and platform_machine != 'x86_64') or (python_full_version < '3.13' and sys_platform != 'darwin')",
+    "python_full_version >= '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
+    "python_full_version < '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
 ]
 dependencies = [
     { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
@@ -1915,7 +1915,7 @@ dev = [
 [package.metadata.requires-dev]
 dev = [
     { name = "clang-format", specifier = "==13.0.1" },
-    { name = "clang-tidy", specifier = "==23.1.3" },
+    { name = "clang-tidy", specifier = "==23.1.7" },
     { name = "esphome", specifier = "==2026.10.0" },
     { name = "prek", specifier = "==0.5.7" },
     { name = "pytest", specifier = "==9.1.1" },
@@ -1945,8 +1945,8 @@ name = "smp"
 version = "4.2.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version >= '3.13' and sys_platform != 'darwin')",
-    "(python_full_version < '3.13' and platform_machine != 'x86_64') or (python_full_version < '3.13' and sys_platform != 'darwin')",
+    "python_full_version >= '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
+    "python_full_version < '3.13' and (platform_machine != 'x86_64' or sys_platform != 'darwin')",
 ]
 dependencies = [
     { name = "cbor2", version = "6.1.5", source = { registry = "https://pypi.org/simple" } },
